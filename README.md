@@ -29,7 +29,7 @@ Developed an interactive Tableau dashboard to analyze emergency department utili
 - Interactive filters allow users to explore utilization by hospital, county, and visit date.
 
 ### Interactive Dashboard
-Available on Tableau Public.
+https://public.tableau.com/views/unit9_17931455404780/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ## Professional Certifications
 - Google Data Analytics Professional Certificate
