@@ -8,6 +8,8 @@ I am a Master of Science in Health Informatics student at Purdue Global with a B
 ### Project Overview
 Developed an interactive Tableau dashboard to analyze emergency department utilization across Massachusetts hospitals and identify geographic patterns in healthcare utilization.
 
+### Dashboard Preview
+![Massachusetts Emergency Department Dasboard](Massachusetts_ED_dasboard.png)
 ### Project Objectives
 - Analyze emergency department visit volumes.
 - Identify counties with the highest utilization.
